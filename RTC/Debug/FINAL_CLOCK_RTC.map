@@ -1,0 +1,711 @@
+Archive member included because of file (symbol)
+
+d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_udivmodqi4.o)
+                              ./HAL/RTC/RTC_program.o (__udivmodqi4)
+d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_udivmodhi4.o)
+                              ./main.o (__udivmodhi4)
+d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_divmodhi4.o)
+                              ./main.o (__divmodhi4)
+d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_exit.o)
+                              d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/../../../../avr/lib/avr5/crtm32.o (exit)
+d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_copy_data.o)
+                              ./main.o (__do_copy_data)
+d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_clear_bss.o)
+                              ./MCAL/TIMER/TIMER_program.o (__do_clear_bss)
+d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_ashldi3.o)
+                              ./HAL/CLCD/CLCD_program.o (__ashldi3)
+d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_udivdi3.o)
+                              ./HAL/CLCD/CLCD_program.o (__udivdi3)
+d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_umoddi3.o)
+                              ./HAL/CLCD/CLCD_program.o (__umoddi3)
+d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_mulsi3.o)
+                              d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_udivdi3.o) (__mulsi3)
+d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_udivmodsi4.o)
+                              d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_udivdi3.o) (__udivmodsi4)
+d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_prologue.o)
+                              d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_udivdi3.o) (__prologue_saves__)
+d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_epilogue.o)
+                              d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_udivdi3.o) (__epilogue_restores__)
+d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_clz.o)
+                              d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_udivdi3.o) (__clz_tab)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+text             0x00000000         0x00020000         xr
+data             0x00800060         0x0000ffa0         rw !x
+eeprom           0x00810000         0x00010000         rw !x
+fuse             0x00820000         0x00000400         rw !x
+lock             0x00830000         0x00000400         rw !x
+signature        0x00840000         0x00000400         rw !x
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/../../../../avr/lib/avr5/crtm32.o
+LOAD ./MCAL/TWI/TWI_Program.o
+LOAD ./MCAL/TIMER/TIMER_program.o
+LOAD ./MCAL/DIO/DIO_program.o
+LOAD ./HAL/RTC/RTC_program.o
+LOAD ./HAL/EEPROM/EEPROM_Program.o
+LOAD ./HAL/CLCD/CLCD_program.o
+LOAD ./main.o
+LOAD d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a
+LOAD d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/../../../../avr/lib/avr5\libc.a
+LOAD d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a
+
+.hash
+ *(.hash)
+
+.dynsym
+ *(.dynsym)
+
+.dynstr
+ *(.dynstr)
+
+.gnu.version
+ *(.gnu.version)
+
+.gnu.version_d
+ *(.gnu.version_d)
+
+.gnu.version_r
+ *(.gnu.version_r)
+
+.rel.init
+ *(.rel.init)
+
+.rela.init
+ *(.rela.init)
+
+.rel.text
+ *(.rel.text)
+ *(.rel.text.*)
+ *(.rel.gnu.linkonce.t*)
+
+.rela.text
+ *(.rela.text)
+ *(.rela.text.*)
+ *(.rela.gnu.linkonce.t*)
+
+.rel.fini
+ *(.rel.fini)
+
+.rela.fini
+ *(.rela.fini)
+
+.rel.rodata
+ *(.rel.rodata)
+ *(.rel.rodata.*)
+ *(.rel.gnu.linkonce.r*)
+
+.rela.rodata
+ *(.rela.rodata)
+ *(.rela.rodata.*)
+ *(.rela.gnu.linkonce.r*)
+
+.rel.data
+ *(.rel.data)
+ *(.rel.data.*)
+ *(.rel.gnu.linkonce.d*)
+
+.rela.data
+ *(.rela.data)
+ *(.rela.data.*)
+ *(.rela.gnu.linkonce.d*)
+
+.rel.ctors
+ *(.rel.ctors)
+
+.rela.ctors
+ *(.rela.ctors)
+
+.rel.dtors
+ *(.rel.dtors)
+
+.rela.dtors
+ *(.rela.dtors)
+
+.rel.got
+ *(.rel.got)
+
+.rela.got
+ *(.rela.got)
+
+.rel.bss
+ *(.rel.bss)
+
+.rela.bss
+ *(.rela.bss)
+
+.rel.plt
+ *(.rel.plt)
+
+.rela.plt
+ *(.rela.plt)
+
+.text           0x00000000     0x384a
+ *(.vectors)
+ .vectors       0x00000000       0x54 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/../../../../avr/lib/avr5/crtm32.o
+                0x00000000                __vectors
+                0x00000000                __vector_default
+ *(.vectors)
+ *(.progmem.gcc*)
+ *(.progmem*)
+                0x00000054                . = ALIGN (0x2)
+                0x00000054                __trampolines_start = .
+ *(.trampolines)
+ .trampolines   0x00000054        0x0 linker stubs
+ *(.trampolines*)
+                0x00000054                __trampolines_end = .
+ *(.jumptables)
+ *(.jumptables*)
+ *(.lowtext)
+ *(.lowtext*)
+                0x00000054                __ctors_start = .
+ *(.ctors)
+                0x00000054                __ctors_end = .
+                0x00000054                __dtors_start = .
+ *(.dtors)
+                0x00000054                __dtors_end = .
+ SORT(*)(.ctors)
+ SORT(*)(.dtors)
+ *(.init0)
+ .init0         0x00000054        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/../../../../avr/lib/avr5/crtm32.o
+                0x00000054                __init
+ *(.init0)
+ *(.init1)
+ *(.init1)
+ *(.init2)
+ .init2         0x00000054        0xc d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/../../../../avr/lib/avr5/crtm32.o
+ *(.init2)
+ *(.init3)
+ *(.init3)
+ *(.init4)
+ .init4         0x00000060       0x16 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_copy_data.o)
+                0x00000060                __do_copy_data
+ .init4         0x00000076       0x10 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_clear_bss.o)
+                0x00000076                __do_clear_bss
+ *(.init4)
+ *(.init5)
+ *(.init5)
+ *(.init6)
+ *(.init6)
+ *(.init7)
+ *(.init7)
+ *(.init8)
+ *(.init8)
+ *(.init9)
+ .init9         0x00000086        0x8 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/../../../../avr/lib/avr5/crtm32.o
+ *(.init9)
+ *(.text)
+ .text          0x0000008e        0x4 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/../../../../avr/lib/avr5/crtm32.o
+                0x0000008e                __vector_1
+                0x0000008e                __vector_12
+                0x0000008e                __bad_interrupt
+                0x0000008e                __vector_6
+                0x0000008e                __vector_3
+                0x0000008e                __vector_13
+                0x0000008e                __vector_17
+                0x0000008e                __vector_19
+                0x0000008e                __vector_7
+                0x0000008e                __vector_5
+                0x0000008e                __vector_4
+                0x0000008e                __vector_9
+                0x0000008e                __vector_2
+                0x0000008e                __vector_15
+                0x0000008e                __vector_8
+                0x0000008e                __vector_14
+                0x0000008e                __vector_16
+                0x0000008e                __vector_18
+                0x0000008e                __vector_20
+ .text          0x00000092        0x0 ./MCAL/TWI/TWI_Program.o
+ .text          0x00000092        0x0 ./MCAL/TIMER/TIMER_program.o
+ .text          0x00000092        0x0 ./MCAL/DIO/DIO_program.o
+ .text          0x00000092        0x0 ./HAL/RTC/RTC_program.o
+ .text          0x00000092        0x0 ./HAL/EEPROM/EEPROM_Program.o
+ .text          0x00000092        0x0 ./HAL/CLCD/CLCD_program.o
+ .text          0x00000092        0x0 ./main.o
+ .text          0x00000092        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_udivmodqi4.o)
+ .text          0x00000092        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_udivmodhi4.o)
+ .text          0x00000092        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_divmodhi4.o)
+ .text          0x00000092        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_exit.o)
+ .text          0x00000092        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_copy_data.o)
+ .text          0x00000092        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_clear_bss.o)
+ .text          0x00000092       0xfe d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_ashldi3.o)
+                0x00000092                __ashldi3
+ .text          0x00000190      0xcea d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_udivdi3.o)
+                0x00000190                __udivdi3
+ .text          0x00000e7a      0xce0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_umoddi3.o)
+                0x00000e7a                __umoddi3
+ .text          0x00001b5a        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_mulsi3.o)
+ .text          0x00001b5a        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_udivmodsi4.o)
+ .text          0x00001b5a        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_prologue.o)
+ .text          0x00001b5a        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_epilogue.o)
+ .text          0x00001b5a        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_clz.o)
+                0x00001b5a                . = ALIGN (0x2)
+ *(.text.*)
+ .text.TWI_voidMasterInit
+                0x00001b5a       0x24 ./MCAL/TWI/TWI_Program.o
+                0x00001b5a                TWI_voidMasterInit
+ .text.TWI_voidStartCondition
+                0x00001b7e       0x10 ./MCAL/TWI/TWI_Program.o
+                0x00001b7e                TWI_voidStartCondition
+ .text.TWI_voidSendSlaveAddressWithWrite
+                0x00001b8e       0x1e ./MCAL/TWI/TWI_Program.o
+                0x00001b8e                TWI_voidSendSlaveAddressWithWrite
+ .text.TWI_voidSendSlaveAddressWithRead
+                0x00001bac       0x16 ./MCAL/TWI/TWI_Program.o
+                0x00001bac                TWI_voidSendSlaveAddressWithRead
+ .text.TWI_voidSendData
+                0x00001bc2       0x12 ./MCAL/TWI/TWI_Program.o
+                0x00001bc2                TWI_voidSendData
+ .text.TWI_u8ReceiveData
+                0x00001bd4       0x1c ./MCAL/TWI/TWI_Program.o
+                0x00001bd4                TWI_u8ReceiveData
+ .text.TWI_voidStopCondition
+                0x00001bf0       0x10 ./MCAL/TWI/TWI_Program.o
+                0x00001bf0                TWI_voidStopCondition
+ .text.TWI_voidWriteRegister
+                0x00001c00       0x2e ./MCAL/TWI/TWI_Program.o
+                0x00001c00                TWI_voidWriteRegister
+ .text.TWI_u8ReadRegister
+                0x00001c2e       0x36 ./MCAL/TWI/TWI_Program.o
+                0x00001c2e                TWI_u8ReadRegister
+ .text.TWI_voidInit
+                0x00001c64        0x8 ./MCAL/TWI/TWI_Program.o
+                0x00001c64                TWI_voidInit
+ .text.TIMER_voidInitT0
+                0x00001c6c       0x2e ./MCAL/TIMER/TIMER_program.o
+                0x00001c6c                TIMER_voidInitT0
+ .text.TIMER_voidPreloadValT0
+                0x00001c9a        0x4 ./MCAL/TIMER/TIMER_program.o
+                0x00001c9a                TIMER_voidPreloadValT0
+ .text.TIMER_voidSetComperMatchValT0
+                0x00001c9e        0x4 ./MCAL/TIMER/TIMER_program.o
+                0x00001c9e                TIMER_voidSetComperMatchValT0
+ .text.TIMER_voidSetFullBack
+                0x00001ca2       0x2a ./MCAL/TIMER/TIMER_program.o
+                0x00001ca2                TIMER_voidSetFullBack
+ .text.__vector_11
+                0x00001ccc       0x52 ./MCAL/TIMER/TIMER_program.o
+                0x00001ccc                __vector_11
+ .text.__vector_10
+                0x00001d1e       0x52 ./MCAL/TIMER/TIMER_program.o
+                0x00001d1e                __vector_10
+ .text.TIMER_voidInitT1
+                0x00001d70       0x40 ./MCAL/TIMER/TIMER_program.o
+                0x00001d70                TIMER_voidInitT1
+ .text.TIMER_voidsetComparMatchT1ChannalA
+                0x00001db0        0x6 ./MCAL/TIMER/TIMER_program.o
+                0x00001db0                TIMER_voidsetComparMatchT1ChannalA
+ .text.TIMER_voidsetComparMatchT1ChannalB
+                0x00001db6        0x6 ./MCAL/TIMER/TIMER_program.o
+                0x00001db6                TIMER_voidsetComparMatchT1ChannalB
+ .text.TIMER_voidsetInputCaptureValue
+                0x00001dbc        0x6 ./MCAL/TIMER/TIMER_program.o
+                0x00001dbc                TIMER_voidsetInputCaptureValue
+ .text.DIO_voidSetPinDirection
+                0x00001dc2      0x11c ./MCAL/DIO/DIO_program.o
+                0x00001dc2                DIO_voidSetPinDirection
+ .text.DIO_voidSetPinValue
+                0x00001ede      0x11c ./MCAL/DIO/DIO_program.o
+                0x00001ede                DIO_voidSetPinValue
+ .text.DIO_u8GetPinValue
+                0x00001ffa       0x5a ./MCAL/DIO/DIO_program.o
+                0x00001ffa                DIO_u8GetPinValue
+ .text.DIO_voidSetPortDirection
+                0x00002054       0x5a ./MCAL/DIO/DIO_program.o
+                0x00002054                DIO_voidSetPortDirection
+ .text.DIO_voidSetPortValue
+                0x000020ae       0x22 ./MCAL/DIO/DIO_program.o
+                0x000020ae                DIO_voidSetPortValue
+ .text.DIO_u8GetPortValue
+                0x000020d0       0x22 ./MCAL/DIO/DIO_program.o
+                0x000020d0                DIO_u8GetPortValue
+ .text.BCD2DEC  0x000020f2       0x14 ./HAL/RTC/RTC_program.o
+ .text.DEC2BCD  0x00002106       0x24 ./HAL/RTC/RTC_program.o
+ .text.RTC_ReadDate
+                0x0000212a       0x32 ./HAL/RTC/RTC_program.o
+                0x0000212a                RTC_ReadDate
+ .text.RTC_ReadTime
+                0x0000215c       0x32 ./HAL/RTC/RTC_program.o
+                0x0000215c                RTC_ReadTime
+ .text.RTC_SetDate
+                0x0000218e       0x3c ./HAL/RTC/RTC_program.o
+                0x0000218e                RTC_SetDate
+ .text.RTC_SetTime
+                0x000021ca       0x3e ./HAL/RTC/RTC_program.o
+                0x000021ca                RTC_SetTime
+ .text.RTC_Init
+                0x00002208        0x8 ./HAL/RTC/RTC_program.o
+                0x00002208                RTC_Init
+ .text.EEPROM_u8ReadByte
+                0x00002210       0x3e ./HAL/EEPROM/EEPROM_Program.o
+                0x00002210                EEPROM_u8ReadByte
+ .text.EEPROM_voidWriteByte
+                0x0000224e       0x44 ./HAL/EEPROM/EEPROM_Program.o
+                0x0000224e                EEPROM_voidWriteByte
+ .text.CLCD_voidSendData
+                0x00002292       0x46 ./HAL/CLCD/CLCD_program.o
+                0x00002292                CLCD_voidSendData
+ .text.CLCD_voidSendNumber
+                0x000022d8      0x374 ./HAL/CLCD/CLCD_program.o
+                0x000022d8                CLCD_voidSendNumber
+ .text.CLCD_voidSend2Digits
+                0x0000264c       0x72 ./HAL/CLCD/CLCD_program.o
+                0x0000264c                CLCD_voidSend2Digits
+ .text.CLCD_voidSendString
+                0x000026be       0x2a ./HAL/CLCD/CLCD_program.o
+                0x000026be                CLCD_voidSendString
+ .text.CLCD_voidSendCommand
+                0x000026e8       0x46 ./HAL/CLCD/CLCD_program.o
+                0x000026e8                CLCD_voidSendCommand
+ .text.CLCD_voidSetPosition
+                0x0000272e       0x1e ./HAL/CLCD/CLCD_program.o
+                0x0000272e                CLCD_voidSetPosition
+ .text.CLCD_voidSendExtraCharacter
+                0x0000274c       0x58 ./HAL/CLCD/CLCD_program.o
+                0x0000274c                CLCD_voidSendExtraCharacter
+ .text.CLCD_voidInit
+                0x000027a4       0x6c ./HAL/CLCD/CLCD_program.o
+                0x000027a4                CLCD_voidInit
+ .text.Deactivate_Buzzer
+                0x00002810       0x14 ./main.o
+                0x00002810                Deactivate_Buzzer
+ .text.Activate_Buzzer
+                0x00002824       0x12 ./main.o
+                0x00002824                Activate_Buzzer
+ .text.Show_Countdown
+                0x00002836       0xa4 ./main.o
+                0x00002836                Show_Countdown
+ .text.Show_Stopwatch
+                0x000028da       0x68 ./main.o
+                0x000028da                Show_Stopwatch
+ .text.Show_Alarm
+                0x00002942       0x4a ./main.o
+                0x00002942                Show_Alarm
+ .text.Show_Date
+                0x0000298c       0x40 ./main.o
+                0x0000298c                Show_Date
+ .text.Show_Time
+                0x000029cc       0x3e ./main.o
+                0x000029cc                Show_Time
+ .text.Btn      0x00002a0a       0x50 ./main.o
+                0x00002a0a                Btn
+ .text.Edit_Countdown
+                0x00002a5a      0x2d6 ./main.o
+                0x00002a5a                Edit_Countdown
+ .text.Edit_Alarm
+                0x00002d30      0x230 ./main.o
+                0x00002d30                Edit_Alarm
+ .text.Edit_Date
+                0x00002f60      0x218 ./main.o
+                0x00002f60                Edit_Date
+ .text.Edit_Time
+                0x00003178      0x1fe ./main.o
+                0x00003178                Edit_Time
+ .text.main     0x00003376      0x37a ./main.o
+                0x00003376                main
+ .text.libgcc   0x000036f0       0x18 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_udivmodqi4.o)
+                0x000036f0                __udivmodqi4
+ .text.libgcc   0x00003708       0x28 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_udivmodhi4.o)
+                0x00003708                __udivmodhi4
+ .text.libgcc   0x00003730       0x26 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_divmodhi4.o)
+                0x00003730                __divmodhi4
+                0x00003730                _div
+ .text.libgcc   0x00003756        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_exit.o)
+ .text.libgcc   0x00003756        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc   0x00003756        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_clear_bss.o)
+ .text.libgcc   0x00003756       0x3e d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_mulsi3.o)
+                0x00003756                __mulsi3
+ .text.libgcc   0x00003794       0x44 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_udivmodsi4.o)
+                0x00003794                __udivmodsi4
+ .text.libgcc   0x000037d8       0x38 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_prologue.o)
+                0x000037d8                __prologue_saves__
+ .text.libgcc   0x00003810       0x36 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_epilogue.o)
+                0x00003810                __epilogue_restores__
+                0x00003846                . = ALIGN (0x2)
+ *(.fini9)
+ .fini9         0x00003846        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_exit.o)
+                0x00003846                exit
+                0x00003846                _exit
+ *(.fini9)
+ *(.fini8)
+ *(.fini8)
+ *(.fini7)
+ *(.fini7)
+ *(.fini6)
+ *(.fini6)
+ *(.fini5)
+ *(.fini5)
+ *(.fini4)
+ *(.fini4)
+ *(.fini3)
+ *(.fini3)
+ *(.fini2)
+ *(.fini2)
+ *(.fini1)
+ *(.fini1)
+ *(.fini0)
+ .fini0         0x00003846        0x4 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_exit.o)
+ *(.fini0)
+                0x0000384a                _etext = .
+
+.data           0x00800060      0x1c2 load address 0x0000384a
+                0x00800060                PROVIDE (__data_start, .)
+ *(.data)
+ .data          0x00800060        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/../../../../avr/lib/avr5/crtm32.o
+ .data          0x00800060        0x0 ./MCAL/TWI/TWI_Program.o
+ .data          0x00800060        0x0 ./MCAL/TIMER/TIMER_program.o
+ .data          0x00800060        0x0 ./MCAL/DIO/DIO_program.o
+ .data          0x00800060        0x0 ./HAL/RTC/RTC_program.o
+ .data          0x00800060        0x0 ./HAL/EEPROM/EEPROM_Program.o
+ .data          0x00800060        0x0 ./HAL/CLCD/CLCD_program.o
+ .data          0x00800060       0xbb ./main.o
+ .data          0x0080011b        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_udivmodqi4.o)
+ .data          0x0080011b        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_udivmodhi4.o)
+ .data          0x0080011b        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_divmodhi4.o)
+ .data          0x0080011b        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_exit.o)
+ .data          0x0080011b        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_copy_data.o)
+ .data          0x0080011b        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_clear_bss.o)
+ .data          0x0080011b        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_ashldi3.o)
+ .data          0x0080011b        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_udivdi3.o)
+ .data          0x0080011b        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_umoddi3.o)
+ .data          0x0080011b        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_mulsi3.o)
+ .data          0x0080011b        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_udivmodsi4.o)
+ .data          0x0080011b        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_prologue.o)
+ .data          0x0080011b        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_epilogue.o)
+ .data          0x0080011b      0x100 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_clz.o)
+                0x0080011b                __clz_tab
+ *(.data*)
+ .data.date     0x0080021b        0x1 ./main.o
+                0x0080021b                date
+ .data.month    0x0080021c        0x1 ./main.o
+                0x0080021c                month
+ .data.year     0x0080021d        0x1 ./main.o
+                0x0080021d                year
+ .data.alarm_hrs
+                0x0080021e        0x1 ./main.o
+                0x0080021e                alarm_hrs
+ .data.alarm_min
+                0x0080021f        0x1 ./main.o
+                0x0080021f                alarm_min
+ .data.countdown_sec
+                0x00800220        0x2 ./main.o
+                0x00800220                countdown_sec
+ *(.rodata)
+ *(.rodata*)
+ *(.gnu.linkonce.d*)
+                0x00800222                . = ALIGN (0x2)
+                0x00800222                _edata = .
+                0x00800222                PROVIDE (__data_end, .)
+
+.bss            0x00800222       0x10
+                0x00800222                PROVIDE (__bss_start, .)
+ *(.bss)
+ .bss           0x00800222        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/../../../../avr/lib/avr5/crtm32.o
+ .bss           0x00800222        0x0 ./MCAL/TWI/TWI_Program.o
+ .bss           0x00800222        0x0 ./MCAL/TIMER/TIMER_program.o
+ .bss           0x00800222        0x0 ./MCAL/DIO/DIO_program.o
+ .bss           0x00800222        0x0 ./HAL/RTC/RTC_program.o
+ .bss           0x00800222        0x0 ./HAL/EEPROM/EEPROM_Program.o
+ .bss           0x00800222        0x0 ./HAL/CLCD/CLCD_program.o
+ .bss           0x00800222        0x0 ./main.o
+ .bss           0x00800222        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_udivmodqi4.o)
+ .bss           0x00800222        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_udivmodhi4.o)
+ .bss           0x00800222        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_divmodhi4.o)
+ .bss           0x00800222        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_exit.o)
+ .bss           0x00800222        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_copy_data.o)
+ .bss           0x00800222        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_clear_bss.o)
+ .bss           0x00800222        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_ashldi3.o)
+ .bss           0x00800222        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_udivdi3.o)
+ .bss           0x00800222        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_umoddi3.o)
+ .bss           0x00800222        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_mulsi3.o)
+ .bss           0x00800222        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_udivmodsi4.o)
+ .bss           0x00800222        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_prologue.o)
+ .bss           0x00800222        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_epilogue.o)
+ .bss           0x00800222        0x0 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_clz.o)
+ *(.bss*)
+ .bss.pf_NotificationOVFT0
+                0x00800222        0x2 ./MCAL/TIMER/TIMER_program.o
+                0x00800222                pf_NotificationOVFT0
+ .bss.pf_NotificationCTCT0
+                0x00800224        0x2 ./MCAL/TIMER/TIMER_program.o
+                0x00800224                pf_NotificationCTCT0
+ .bss.hrs       0x00800226        0x1 ./main.o
+                0x00800226                hrs
+ .bss.min       0x00800227        0x1 ./main.o
+                0x00800227                min
+ .bss.sec       0x00800228        0x1 ./main.o
+                0x00800228                sec
+ .bss.alarm_enabled
+                0x00800229        0x1 ./main.o
+                0x00800229                alarm_enabled
+ .bss.stopwatch_sec
+                0x0080022a        0x2 ./main.o
+                0x0080022a                stopwatch_sec
+ .bss.stopwatch_run
+                0x0080022c        0x1 ./main.o
+                0x0080022c                stopwatch_run
+ .bss.countdown_run
+                0x0080022d        0x1 ./main.o
+                0x0080022d                countdown_run
+ .bss.buzzer_on
+                0x0080022e        0x1 ./main.o
+                0x0080022e                buzzer_on
+ .bss.alarm_triggered
+                0x0080022f        0x1 ./main.o
+                0x0080022f                alarm_triggered
+ .bss.mode      0x00800230        0x1 ./main.o
+                0x00800230                mode
+ .bss.field     0x00800231        0x1 ./main.o
+                0x00800231                field
+ *(COMMON)
+                0x00800232                PROVIDE (__bss_end, .)
+                0x0000384a                __data_load_start = LOADADDR (.data)
+                0x00003a0c                __data_load_end = (__data_load_start + SIZEOF (.data))
+
+.noinit         0x00800232        0x0
+                0x00800232                PROVIDE (__noinit_start, .)
+ *(.noinit*)
+                0x00800232                PROVIDE (__noinit_end, .)
+                0x00800232                _end = .
+                0x00800232                PROVIDE (__heap_start, .)
+
+.eeprom         0x00810000        0x0
+ *(.eeprom*)
+                0x00810000                __eeprom_end = .
+
+.fuse
+ *(.fuse)
+ *(.lfuse)
+ *(.hfuse)
+ *(.efuse)
+
+.lock
+ *(.lock*)
+
+.signature
+ *(.signature*)
+
+.stab           0x00000000     0x38dc
+ *(.stab)
+ .stab          0x00000000      0x534 ./MCAL/TWI/TWI_Program.o
+ .stab          0x00000534      0x48c ./MCAL/TIMER/TIMER_program.o
+                                0x498 (size before relaxing)
+ .stab          0x000009c0      0x57c ./MCAL/DIO/DIO_program.o
+                                0x588 (size before relaxing)
+ .stab          0x00000f3c      0x378 ./HAL/RTC/RTC_program.o
+                                0x384 (size before relaxing)
+ .stab          0x000012b4      0x474 ./HAL/EEPROM/EEPROM_Program.o
+                                0x480 (size before relaxing)
+ .stab          0x00001728      0x6cc ./HAL/CLCD/CLCD_program.o
+                                0x864 (size before relaxing)
+ .stab          0x00001df4     0x1ae8 ./main.o
+                               0x1c80 (size before relaxing)
+
+.stabstr        0x00000000     0x151a
+ *(.stabstr)
+ .stabstr       0x00000000     0x151a ./MCAL/TWI/TWI_Program.o
+
+.stab.excl
+ *(.stab.excl)
+
+.stab.exclstr
+ *(.stab.exclstr)
+
+.stab.index
+ *(.stab.index)
+
+.stab.indexstr
+ *(.stab.indexstr)
+
+.comment
+ *(.comment)
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges  0x00000000       0x60
+ *(.debug_aranges)
+ .debug_aranges
+                0x00000000       0x20 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_ashldi3.o)
+ .debug_aranges
+                0x00000020       0x20 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_udivdi3.o)
+ .debug_aranges
+                0x00000040       0x20 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_umoddi3.o)
+
+.debug_pubnames
+                0x00000000       0x80
+ *(.debug_pubnames)
+ .debug_pubnames
+                0x00000000       0x20 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_ashldi3.o)
+ .debug_pubnames
+                0x00000020       0x20 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_udivdi3.o)
+ .debug_pubnames
+                0x00000040       0x20 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_umoddi3.o)
+ .debug_pubnames
+                0x00000060       0x20 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_clz.o)
+
+.debug_info     0x00000000     0x109d
+ *(.debug_info)
+ .debug_info    0x00000000      0x17f d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_ashldi3.o)
+ .debug_info    0x0000017f      0x71e d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_udivdi3.o)
+ .debug_info    0x0000089d      0x757 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_umoddi3.o)
+ .debug_info    0x00000ff4       0xa9 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_clz.o)
+ *(.gnu.linkonce.wi.*)
+
+.debug_abbrev   0x00000000      0x469
+ *(.debug_abbrev)
+ .debug_abbrev  0x00000000       0xee d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_ashldi3.o)
+ .debug_abbrev  0x000000ee      0x181 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_udivdi3.o)
+ .debug_abbrev  0x0000026f      0x190 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_umoddi3.o)
+ .debug_abbrev  0x000003ff       0x6a d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_clz.o)
+
+.debug_line     0x00000000      0x55b
+ *(.debug_line)
+ .debug_line    0x00000000       0xd7 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_ashldi3.o)
+ .debug_line    0x000000d7      0x1d8 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_udivdi3.o)
+ .debug_line    0x000002af      0x230 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_umoddi3.o)
+ .debug_line    0x000004df       0x7c d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_clz.o)
+
+.debug_frame    0x00000000       0x60
+ *(.debug_frame)
+ .debug_frame   0x00000000       0x20 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_ashldi3.o)
+ .debug_frame   0x00000020       0x20 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_udivdi3.o)
+ .debug_frame   0x00000040       0x20 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_umoddi3.o)
+
+.debug_str      0x00000000      0x16a
+ *(.debug_str)
+ .debug_str     0x00000000       0xe4 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_ashldi3.o)
+                                0x131 (size before relaxing)
+ .debug_str     0x000000e4       0x7c d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_udivdi3.o)
+                                0x18a (size before relaxing)
+ .debug_str     0x00000160        0xa d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_umoddi3.o)
+                                0x18a (size before relaxing)
+ .debug_str     0x00000000       0xf4 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_clz.o)
+
+.debug_loc      0x00000000     0x1a1e
+ *(.debug_loc)
+ .debug_loc     0x00000000       0xf8 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_ashldi3.o)
+ .debug_loc     0x000000f8      0xe74 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_udivdi3.o)
+ .debug_loc     0x00000f6c      0xab2 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_umoddi3.o)
+
+.debug_macinfo
+ *(.debug_macinfo)
+OUTPUT(FINAL_CLOCK_RTC.elf elf32-avr)
+LOAD linker stubs
+
+.debug_ranges   0x00000000       0x30
+ .debug_ranges  0x00000000       0x18 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_udivdi3.o)
+ .debug_ranges  0x00000018       0x18 d:/imt/avr_imt_sdk/imt_sdk_win_64/winavr/bin/../lib/gcc/avr/4.3.3/avr5\libgcc.a(_umoddi3.o)
