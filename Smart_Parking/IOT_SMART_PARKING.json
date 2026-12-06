@@ -1,0 +1,1044 @@
+[
+    {
+        "id": "f82dddb017ba8692",
+        "type": "tab",
+        "label": "Flow 2",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "d6d73c4b4eb1800e",
+        "type": "tab",
+        "label": "Flow 2",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "85072da248492eb3",
+        "type": "tab",
+        "label": "Parking",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "a8c9a90522a608ba",
+        "type": "tab",
+        "label": "Parking",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "7299ce33cceb8692",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "localhost",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "pk_base",
+        "type": "ui-base",
+        "name": "Parking",
+        "path": "/dashboard",
+        "includeClientData": true,
+        "acceptsClientConfig": [
+            "ui-notification",
+            "ui-control"
+        ],
+        "showPathInSidebar": false,
+        "navigationStyle": "default",
+        "titleBarStyle": "default"
+    },
+    {
+        "id": "pk_theme",
+        "type": "ui-theme",
+        "name": "Default",
+        "colors": {
+            "surface": "#ffffff",
+            "primary": "#0094ce",
+            "bgPage": "#eeeeee",
+            "groupBg": "#ffffff",
+            "groupOutline": "#cccccc"
+        },
+        "sizes": {
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "pk_page",
+        "type": "ui-page",
+        "name": "Parking",
+        "ui": "pk_base",
+        "path": "/parking",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "pk_theme",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 1,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "pk_group",
+        "type": "ui-group",
+        "name": "Parking",
+        "page": "pk_page",
+        "width": "6",
+        "height": "1",
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "0e623d4e9f4a3e1c",
+        "type": "ui-group",
+        "name": "Status",
+        "page": "pk_page",
+        "width": "6",
+        "height": "1",
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "338837e70b52e442",
+        "type": "ui-group",
+        "name": "Gate control",
+        "page": "pk_page",
+        "width": "6",
+        "height": "1",
+        "order": 2,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "e478c09ecb094d84",
+        "type": "ui-group",
+        "name": "Events",
+        "page": "pk_page",
+        "width": "6",
+        "height": "1",
+        "order": 3,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "c0c6d496d8937f7a",
+        "type": "mqtt-broker",
+        "name": "Mosquitto",
+        "broker": "localhost",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "ff0fe7552faab951",
+        "type": "ui-group",
+        "name": "Smart Parking",
+        "page": "pk_page",
+        "width": "6",
+        "height": "1",
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "7e5a85280af9b09e",
+        "type": "mqtt-broker",
+        "name": "Mosquitto",
+        "broker": "localhost",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "np_theme",
+        "type": "ui-theme",
+        "name": "Parking Theme",
+        "colors": {
+            "surface": "#ffffff",
+            "primary": "#0094ce",
+            "bgPage": "#eeeeee",
+            "groupBg": "#ffffff",
+            "groupOutline": "#cccccc"
+        },
+        "sizes": {
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "6px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "np_page",
+        "type": "ui-page",
+        "name": "Smart Parking",
+        "ui": "pk_base",
+        "path": "/main",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "np_theme",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 1,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "np_g_status",
+        "type": "ui-group",
+        "name": "Status",
+        "page": "np_page",
+        "width": "6",
+        "height": "1",
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "np_g_gates",
+        "type": "ui-group",
+        "name": "Gate control",
+        "page": "np_page",
+        "width": "6",
+        "height": "1",
+        "order": 2,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "np_g_rot",
+        "type": "ui-group",
+        "name": "Rotary control",
+        "page": "np_page",
+        "width": "6",
+        "height": "1",
+        "order": 3,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "np_g_ev",
+        "type": "ui-group",
+        "name": "Events",
+        "page": "np_page",
+        "width": "6",
+        "height": "1",
+        "order": 4,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "386091ca18a0c665",
+        "type": "aedes broker",
+        "z": "f82dddb017ba8692",
+        "name": "",
+        "mqtt_port": 1883,
+        "mqtt_ws_bind": "port",
+        "mqtt_ws_port": "",
+        "mqtt_ws_path": "",
+        "cert": "",
+        "key": "",
+        "ca": "",
+        "certname": "",
+        "keyname": "",
+        "caname": "",
+        "persistence_bind": "memory",
+        "dburl": "",
+        "persist_to_file": false,
+        "usetls": false,
+        "x": 230,
+        "y": 260,
+        "wires": [
+            [],
+            []
+        ]
+    },
+    {
+        "id": "07237df7f6419f3b",
+        "type": "mqtt in",
+        "z": "f82dddb017ba8692",
+        "name": "",
+        "topic": "parking/#",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "7299ce33cceb8692",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 500,
+        "y": 260,
+        "wires": [
+            [
+                "b839c20d736e19b9"
+            ]
+        ]
+    },
+    {
+        "id": "b839c20d736e19b9",
+        "type": "debug",
+        "z": "f82dddb017ba8692",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 740,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "5554c3a05ad58efd",
+        "type": "aedes broker",
+        "z": "d6d73c4b4eb1800e",
+        "name": "",
+        "mqtt_port": 1883,
+        "mqtt_ws_bind": "port",
+        "mqtt_ws_port": "",
+        "mqtt_ws_path": "",
+        "cert": "",
+        "key": "",
+        "ca": "",
+        "certname": "",
+        "keyname": "",
+        "caname": "",
+        "persistence_bind": "memory",
+        "dburl": "",
+        "persist_to_file": false,
+        "usetls": false,
+        "x": 230,
+        "y": 260,
+        "wires": [
+            [],
+            []
+        ]
+    },
+    {
+        "id": "ec6d5494a4474831",
+        "type": "mqtt in",
+        "z": "d6d73c4b4eb1800e",
+        "name": "",
+        "topic": "parking/#",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "7299ce33cceb8692",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 500,
+        "y": 260,
+        "wires": [
+            [
+                "079d269f44976fd0"
+            ]
+        ]
+    },
+    {
+        "id": "079d269f44976fd0",
+        "type": "debug",
+        "z": "d6d73c4b4eb1800e",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 740,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "7f3d32fe88a56519",
+        "type": "mqtt in",
+        "z": "85072da248492eb3",
+        "name": "parking/status",
+        "topic": "parking/status",
+        "qos": "0",
+        "datatype": "json",
+        "broker": "c0c6d496d8937f7a",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 150,
+        "y": 100,
+        "wires": [
+            [
+                "449817415ffde79d"
+            ]
+        ]
+    },
+    {
+        "id": "449817415ffde79d",
+        "type": "function",
+        "z": "85072da248492eb3",
+        "name": "Split status",
+        "func": "var s = msg.payload;\nif (typeof s !== 'object' || s === null) return null;\nvar n = Number(s.n), r = Number(s.r);\nreturn [\n  {payload: (8 - n - r) + ' / 8'},\n  {payload: (5 - n) + ' / 5'},\n  {payload: (3 - r) + ' / 3'},\n  {payload: s.fire ? 'FIRE ALARM!' : 'Normal'},\n  {payload: s.in ? 'OPEN' : 'Closed'},\n  {payload: s.out ? 'OPEN' : 'Closed'}\n];",
+        "outputs": 6,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 380,
+        "y": 100,
+        "wires": [
+            [
+                "65c74ba763db645e"
+            ],
+            [
+                "3fceb0792dc6d828"
+            ],
+            [
+                "a2b1c815c8e326da"
+            ],
+            [
+                "3ad51de6438b3b17"
+            ],
+            [
+                "1dfdc4f45f9bc447"
+            ],
+            [
+                "0aa433d5aec13d0c"
+            ]
+        ]
+    },
+    {
+        "id": "65c74ba763db645e",
+        "type": "ui-text",
+        "z": "85072da248492eb3",
+        "group": "0e623d4e9f4a3e1c",
+        "order": 1,
+        "width": "6",
+        "height": "1",
+        "name": "Total free spots",
+        "label": "Total free spots",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "className": "",
+        "x": 640,
+        "y": 40,
+        "wires": []
+    },
+    {
+        "id": "3fceb0792dc6d828",
+        "type": "ui-text",
+        "z": "85072da248492eb3",
+        "group": "0e623d4e9f4a3e1c",
+        "order": 2,
+        "width": "6",
+        "height": "1",
+        "name": "Standard free",
+        "label": "Standard free",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "className": "",
+        "x": 640,
+        "y": 80,
+        "wires": []
+    },
+    {
+        "id": "a2b1c815c8e326da",
+        "type": "ui-text",
+        "z": "85072da248492eb3",
+        "group": "0e623d4e9f4a3e1c",
+        "order": 3,
+        "width": "6",
+        "height": "1",
+        "name": "Rotary free",
+        "label": "Rotary free",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "className": "",
+        "x": 640,
+        "y": 120,
+        "wires": []
+    },
+    {
+        "id": "3ad51de6438b3b17",
+        "type": "ui-text",
+        "z": "85072da248492eb3",
+        "group": "0e623d4e9f4a3e1c",
+        "order": 4,
+        "width": "6",
+        "height": "1",
+        "name": "Fire status",
+        "label": "Fire status",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "className": "",
+        "x": 640,
+        "y": 160,
+        "wires": []
+    },
+    {
+        "id": "1dfdc4f45f9bc447",
+        "type": "ui-text",
+        "z": "85072da248492eb3",
+        "group": "0e623d4e9f4a3e1c",
+        "order": 5,
+        "width": "6",
+        "height": "1",
+        "name": "Entry gate",
+        "label": "Entry gate",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "className": "",
+        "x": 640,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "0aa433d5aec13d0c",
+        "type": "ui-text",
+        "z": "85072da248492eb3",
+        "group": "0e623d4e9f4a3e1c",
+        "order": 6,
+        "width": "6",
+        "height": "1",
+        "name": "Exit gate",
+        "label": "Exit gate",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "className": "",
+        "x": 640,
+        "y": 240,
+        "wires": []
+    },
+    {
+        "id": "7102aa5ff9462469",
+        "type": "mqtt in",
+        "z": "85072da248492eb3",
+        "name": "parking/entry",
+        "topic": "parking/entry",
+        "qos": "0",
+        "datatype": "json",
+        "broker": "c0c6d496d8937f7a",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 150,
+        "y": 570,
+        "wires": [
+            [
+                "96022017b794587d"
+            ]
+        ]
+    },
+    {
+        "id": "96022017b794587d",
+        "type": "function",
+        "z": "85072da248492eb3",
+        "name": "Format entry",
+        "func": "var u = (msg.payload && msg.payload.uid) ? msg.payload.uid : '?';\nmsg.payload = u + ' at ' + new Date().toLocaleTimeString();\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 380,
+        "y": 570,
+        "wires": [
+            [
+                "bc025907e139a6a8"
+            ]
+        ]
+    },
+    {
+        "id": "bc025907e139a6a8",
+        "type": "ui-text",
+        "z": "85072da248492eb3",
+        "group": "e478c09ecb094d84",
+        "order": 1,
+        "width": "6",
+        "height": "1",
+        "name": "Last entry (card)",
+        "label": "Last entry (card)",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "className": "",
+        "x": 640,
+        "y": 570,
+        "wires": []
+    },
+    {
+        "id": "594654d372c31ec1",
+        "type": "mqtt in",
+        "z": "85072da248492eb3",
+        "name": "parking/exit",
+        "topic": "parking/exit",
+        "qos": "0",
+        "datatype": "json",
+        "broker": "c0c6d496d8937f7a",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 150,
+        "y": 620,
+        "wires": [
+            [
+                "90be0d5665ae7932"
+            ]
+        ]
+    },
+    {
+        "id": "90be0d5665ae7932",
+        "type": "function",
+        "z": "85072da248492eb3",
+        "name": "Format exit",
+        "func": "msg.payload = 'Car left at ' + new Date().toLocaleTimeString();\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 380,
+        "y": 620,
+        "wires": [
+            [
+                "efd1164207612a5f"
+            ]
+        ]
+    },
+    {
+        "id": "efd1164207612a5f",
+        "type": "ui-text",
+        "z": "85072da248492eb3",
+        "group": "e478c09ecb094d84",
+        "order": 2,
+        "width": "6",
+        "height": "1",
+        "name": "Last exit",
+        "label": "Last exit",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "className": "",
+        "x": 640,
+        "y": 620,
+        "wires": []
+    },
+    {
+        "id": "51732c299cbbf22b",
+        "type": "mqtt in",
+        "z": "85072da248492eb3",
+        "name": "parking/rotary",
+        "topic": "parking/rotary",
+        "qos": "0",
+        "datatype": "json",
+        "broker": "c0c6d496d8937f7a",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 150,
+        "y": 670,
+        "wires": [
+            [
+                "6b83f55ab328ba72"
+            ]
+        ]
+    },
+    {
+        "id": "6b83f55ab328ba72",
+        "type": "function",
+        "z": "85072da248492eb3",
+        "name": "Format rotary",
+        "func": "msg.payload = 'Car in rotary at ' + new Date().toLocaleTimeString();\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 380,
+        "y": 670,
+        "wires": [
+            [
+                "2f98af24aa66259a"
+            ]
+        ]
+    },
+    {
+        "id": "2f98af24aa66259a",
+        "type": "ui-text",
+        "z": "85072da248492eb3",
+        "group": "e478c09ecb094d84",
+        "order": 3,
+        "width": "6",
+        "height": "1",
+        "name": "Last rotary",
+        "label": "Last rotary",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "className": "",
+        "x": 640,
+        "y": 670,
+        "wires": []
+    },
+    {
+        "id": "20c0d1c362004902",
+        "type": "ui-template",
+        "z": "a8c9a90522a608ba",
+        "group": "ff0fe7552faab951",
+        "page": "",
+        "name": "LCD + gates",
+        "order": 1,
+        "width": "6",
+        "height": "7",
+        "head": "",
+        "format": "<template>\n  <div class=\"pk\">\n    <div class=\"lcd\" :class=\"{ fire: fire }\">\n      <div class=\"row\">{{ line1 }}</div>\n      <div class=\"row\">{{ line2 }}</div>\n    </div>\n    <div class=\"cars\">\n      <div class=\"cars-label\">Cars in garage</div>\n      <div class=\"cars-num\">{{ ready ? cars : '-' }} <span class=\"cars-of\">/ 8</span></div>\n      <div class=\"cars-sub\">Standard: {{ ready ? occN : '-' }} / 5 &nbsp;|&nbsp; Rotary: {{ ready ? occR : '-' }} / 3</div>\n    </div>\n    <div class=\"gates\">\n      <button class=\"gbtn\" :class=\"{ on: entryOpen }\" @click=\"toggle('entry')\">\n        {{ entryOpen ? 'Close Entry Gate' : 'Open Entry Gate' }}\n      </button>\n      <button class=\"gbtn\" :class=\"{ on: exitOpen }\" @click=\"toggle('exit')\">\n        {{ exitOpen ? 'Close Exit Gate' : 'Open Exit Gate' }}\n      </button>\n    </div>\n  </div>\n</template>\n\n<script>\nexport default {\n  data() {\n    return { ready: false, freeN: 5, freeR: 3, occN: 0, occR: 0, fire: false, entryOpen: false, exitOpen: false, flash: '', timer: null }\n  },\n  computed: {\n    cars() { return this.occN + this.occR },\n    line1() {\n      if (!this.ready) return 'Smart Parking'\n      if (this.fire) return '!! FIRE ALARM !!'\n      return 'Std:' + this.freeN + '/5 Rot:' + this.freeR + '/3'\n    },\n    line2() {\n      if (!this.ready) return 'Waiting ESP32...'\n      if (this.fire) return '  EXIT OPENED'\n      if (this.flash) return this.flash\n      if (this.freeN + this.freeR === 0) return 'PARKING FULL'\n      return 'Scan your card'\n    }\n  },\n  watch: {\n    msg(m) {\n      if (!m) return\n      var p = m.payload\n      if (m.topic === 'parking/status' && p && typeof p === 'object') {\n        this.ready = true\n        this.occN = Number(p.n)\n        this.occR = Number(p.r)\n        this.freeN = 5 - Number(p.n)\n        this.freeR = 3 - Number(p.r)\n        this.fire = !!p.fire\n        this.entryOpen = !!p.in\n        this.exitOpen = !!p.out\n      } else if (m.topic === 'parking/entry') {\n        this.show(p && p.uid === 'APP' ? 'OPENED (APP)' : 'ALLOWED', 4000)\n      } else if (m.topic === 'parking/exit') {\n        this.show('Goodbye!', 3000)\n      } else if (m.topic === 'parking/rotary') {\n        this.show('Rotary: car in', 2000)\n      }\n    }\n  },\n  methods: {\n    show(text, ms) {\n      this.flash = text\n      if (this.timer) clearTimeout(this.timer)\n      this.timer = setTimeout(() => { this.flash = '' }, ms)\n    },\n    toggle(which) {\n      var isOpen = which === 'entry' ? this.entryOpen : this.exitOpen\n      this.send({ topic: which, payload: isOpen ? 'close' : 'open' })\n    }\n  }\n}\n</script>\n\n<style>\n.pk { display: flex; flex-direction: column; gap: 16px; align-items: center; }\n.lcd {\n  background: #a3c93a; color: #1b2a07; font-family: 'Courier New', monospace;\n  font-weight: bold; font-size: 24px; letter-spacing: 2px; white-space: pre;\n  padding: 16px 20px; border-radius: 8px; border: 6px solid #3a3a3a;\n  min-width: 380px; box-shadow: inset 0 0 12px rgba(0,0,0,.35);\n}\n.lcd.fire { background: #e04a3a; color: #fff; }\n.lcd .row { min-height: 32px; }\n.cars { text-align: center; width: 100%; padding: 8px 0; }\n.cars-label { font-size: 15px; color: #666; }\n.cars-num { font-size: 56px; font-weight: 700; line-height: 1.1; color: #0094ce; }\n.cars-of { font-size: 24px; color: #999; font-weight: 500; }\n.cars-sub { font-size: 14px; color: #666; }\n.gates { display: flex; gap: 12px; width: 100%; }\n.gbtn {\n  flex: 1; padding: 14px; border: none; border-radius: 6px; cursor: pointer;\n  background: #0094ce; color: #fff; font-size: 16px; font-weight: 600;\n}\n.gbtn.on { background: #d9534f; }\n</style>",
+        "storeOutMessages": true,
+        "passthru": false,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 460,
+        "y": 200,
+        "wires": [
+            [
+                "72342f4aa067127d"
+            ]
+        ]
+    },
+    {
+        "id": "435c840d171a5396",
+        "type": "mqtt in",
+        "z": "a8c9a90522a608ba",
+        "name": "parking/status",
+        "topic": "parking/status",
+        "qos": "0",
+        "datatype": "json",
+        "broker": "7e5a85280af9b09e",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 150,
+        "y": 100,
+        "wires": [
+            [
+                "20c0d1c362004902"
+            ]
+        ]
+    },
+    {
+        "id": "a665027175f3330b",
+        "type": "mqtt in",
+        "z": "a8c9a90522a608ba",
+        "name": "parking/entry",
+        "topic": "parking/entry",
+        "qos": "0",
+        "datatype": "json",
+        "broker": "7e5a85280af9b09e",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 150,
+        "y": 160,
+        "wires": [
+            [
+                "20c0d1c362004902"
+            ]
+        ]
+    },
+    {
+        "id": "ed775f9a59d9c68b",
+        "type": "mqtt in",
+        "z": "a8c9a90522a608ba",
+        "name": "parking/exit",
+        "topic": "parking/exit",
+        "qos": "0",
+        "datatype": "json",
+        "broker": "7e5a85280af9b09e",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 150,
+        "y": 220,
+        "wires": [
+            [
+                "20c0d1c362004902"
+            ]
+        ]
+    },
+    {
+        "id": "1bafc8904c09838f",
+        "type": "mqtt in",
+        "z": "a8c9a90522a608ba",
+        "name": "parking/rotary",
+        "topic": "parking/rotary",
+        "qos": "0",
+        "datatype": "json",
+        "broker": "7e5a85280af9b09e",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 150,
+        "y": 280,
+        "wires": [
+            [
+                "20c0d1c362004902"
+            ]
+        ]
+    },
+    {
+        "id": "72342f4aa067127d",
+        "type": "function",
+        "z": "a8c9a90522a608ba",
+        "name": "Route gate command",
+        "func": "if (msg.topic === 'entry') return [{payload: msg.payload}, null];\nif (msg.topic === 'exit') return [null, {payload: msg.payload}];\nreturn null;",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 730,
+        "y": 200,
+        "wires": [
+            [
+                "a17cd1af8378e81a"
+            ],
+            [
+                "4e1334a289dde096"
+            ]
+        ]
+    },
+    {
+        "id": "a17cd1af8378e81a",
+        "type": "mqtt out",
+        "z": "a8c9a90522a608ba",
+        "name": "parking/cmd/entry",
+        "topic": "parking/cmd/entry",
+        "qos": "0",
+        "retain": "false",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "7e5a85280af9b09e",
+        "x": 980,
+        "y": 170,
+        "wires": []
+    },
+    {
+        "id": "4e1334a289dde096",
+        "type": "mqtt out",
+        "z": "a8c9a90522a608ba",
+        "name": "parking/cmd/exit",
+        "topic": "parking/cmd/exit",
+        "qos": "0",
+        "retain": "true",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "7e5a85280af9b09e",
+        "x": 980,
+        "y": 230,
+        "wires": []
+    },
+    {
+        "id": "1085ef5c8b353029",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "@flowfuse/node-red-dashboard": "1.37.0",
+            "node-red-contrib-aedes": "1.4.0"
+        }
+    }
+]
